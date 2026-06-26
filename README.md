@@ -1,16 +1,60 @@
-## Hi there 👋
+Hi 👋, I'm Leela Prasanth
+🚀 Data Science & AI Student | Python Developer | Future AI Engineer
 
-<!--
-**galileelaprasanth-555/galileelaprasanth-555** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img align="right" alt="Coding" width="350" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
-Here are some ideas to get you started:
+🎓 Passionate about Data Science, Artificial Intelligence, and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💡 I enjoy building projects that solve real-world problems using Python, Data Analytics, and AI.
+
+🌱 Currently learning:
+
+Data Science
+Machine Learning
+Deep Learning
+Computer Vision
+Generative AI
+
+🎯 Career Goal:
+Become an AI Engineer and Datascientist contribute to innovative  solutions.
+
+🌐 Connect With Me
+
+www.linkedin.com/in/gali-leela-prasanth5418
+
+
+
+
+<!-- Add your Email below -->
+
+
+
+
+💻 Tech Stack
+Languages
+
+
+
+
+
+
+Data Science & AI
+
+
+
+
+
+
+
+
+Tools
+
+
+
+
+
+
+
+📊 GitHub Stats
+
+
